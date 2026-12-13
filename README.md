@@ -12,14 +12,14 @@ The original repository and release page were taken down by the author. this arc
 - **Original creation date:** `2026-06-17`
 - **Original deletion date:** `somewhere from 2026-12-02 to 2026-12-10`
 - **Reupload date:** `2026-12-13`
-- **Build version:** `1.0.0` (last preserved revision)
+- **Build version:** `1.0.0`
 
 ## Known Issues & Notes
 
 - **Locked chest:** Main menu contains a locked chest that does not respond to any interaction due to a broken trigger. A valid access key still exists in the project resources - to save time hunting for it or working around the dead trigger, the key is provided directly below:
   ```text
-  2char_20100616
-```
+  2char_20100616```
+
 Shaders & lighting: 3rd-party shader packs may break custom fog and flashlight rendering. Use vanilla rendering or Sodium only.
 
 World generation: Designed for singleplayer runs started through the custom menu flow & standard world presets will not initialize custom locations.
