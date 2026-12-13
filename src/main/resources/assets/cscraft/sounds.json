@@ -1,0 +1,107 @@
+{
+  "deagle_fire": {
+    "category": "player",
+    "sounds": [
+      "cscraft:deagle_fire"
+    ]
+  },
+  "deagle_reload": {
+    "category": "player",
+    "sounds": [
+      "cscraft:deagle_reload"
+    ]
+  },
+  "knife_slash": {
+    "category": "player",
+    "sounds": [
+      "cscraft:knife_slash"
+    ]
+  },
+  "knife_stab": {
+    "category": "player",
+    "sounds": [
+      "cscraft:knife_stab"
+    ]
+  },
+  "entity.fast_zombie.ambient": {
+    "category": "hostile",
+    "sounds": [
+      "cscraft:fast_zombie/fz_ambient"
+    ],
+    "subtitle": "Fast Zombie moans"
+  },
+  "entity.fast_zombie.alert": {
+    "category": "hostile",
+    "sounds": [
+      "cscraft:fast_zombie/fz_alert"
+    ],
+    "subtitle": "Fast Zombie alerts"
+  },
+  "entity.fast_zombie.attack": {
+    "category": "hostile",
+    "sounds": [
+      "cscraft:fast_zombie/fz_attack"
+    ],
+    "subtitle": "Fast Zombie attacks"
+  },
+  "entity.fast_zombie.hurt": {
+    "category": "hostile",
+    "sounds": [
+      "cscraft:fast_zombie/fz_hurt"
+    ],
+    "subtitle": "Fast Zombie hurts"
+  },
+  "entity.fast_zombie.death": {
+    "category": "hostile",
+    "sounds": [
+      "cscraft:fast_zombie/fz_death"
+    ],
+    "subtitle": "Fast Zombie dies"
+  },
+  "entity.fast_zombie.scream": {
+    "category": "hostile",
+    "sounds": [
+      "cscraft:fast_zombie/fz_scream"
+    ],
+    "subtitle": "Fast Zombie screams"
+  },
+  "ambient.wind": {
+    "category": "ambient",
+    "sounds": [
+      {
+        "name": "cscraft:wind",
+        "stream": true
+      }
+    ]
+  },
+  "ambient.lamps": {
+    "category": "ambient",
+    "sounds": [
+      {
+        "name": "cscraft:lamps",
+        "stream": true
+      }
+    ]
+  },
+  "ambient.void": {
+    "category": "ambient",
+    "sounds": [
+      {
+        "name": "cscraft:void",
+        "stream": true
+      }
+    ]
+  },
+  "music.menu": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "cscraft:menu",
+        "stream": true
+      }
+    ]
+  }
+}
+```[cite: 8, 9, 10]
+
+Сохраняй файл строго в кодировке **UTF-8** (без BOM или обычный UTF-8 — в Блокноте просто «Сохранить»). Как только закинешь в код регистрацию и логику воспроизведения — дай знать, подключим к уровням и меню.
