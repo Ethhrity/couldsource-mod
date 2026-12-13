@@ -18,7 +18,7 @@ The original repository and release page were taken down by the author. this arc
 
 - **Locked chest:** Main menu contains a locked chest that does not respond to any interaction due to a broken trigger. A valid access key still exists in the project resources - to save time hunting for it or working around the dead trigger, the key is provided directly below:
   ```text
-  2char_20100616```
+  2char_20100616
 
 Shaders & lighting: 3rd-party shader packs may break custom fog and flashlight rendering. Use vanilla rendering or Sodium only.
 
