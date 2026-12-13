@@ -1,6 +1,6 @@
 # COLDSOURCE / CSCraft (1.20.1 Fabric) - Archive Reupload
 
-Disclaimer: Hosted strictly for archival and preservation purposes. If you are the original creator and wish to have this build removed, please open an issue or submit a takedown request and the repository will be taken down promptly.
+Disclaimer: Hosted strictly for archival purposes. If you are the original creator and wish to have this removed, please open an issue or submit a takedown request and the repository will be taken down promptly.
 
 Recovered build of a mod for **Minecraft 1.20.1 (Fabric)**.  
 The original repository and release page were taken down by the author. this archive was rebuilt from a preserved local copy with no modifications to gameplay assets.
@@ -16,7 +16,7 @@ The original repository and release page were taken down by the author. this arc
 
 ## Known Issues & Notes
 
-- **Locked chest:** Main menu contains a locked chest that does not respond to any interaction due to a broken trigger. A valid access key still exists in the project resources - to save time hunting for it or working around the dead trigger, the key is provided directly below:
+- **Locked chest:** Main menu contains a locked chest that does not respond to any interaction due to a broken trigger. A valid access key still exists in the project resources - to save time searching for it the key is provided directly below:
   ```text
   2char_20100616
 
